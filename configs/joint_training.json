@@ -1,0 +1,42 @@
+{
+  "schema": "uieb-mixed-training-1",
+  "seed": 3407,
+  "epochs": 24,
+  "batch": 8,
+  "microbatch": 2,
+  "geometry": "256 square area RGB",
+  "loss": "L1 + 0.2 Gaussian SSIM + 2 MSE",
+  "exposure_probability": 0.25,
+  "selection": "last epoch fixed before test; validation diagnostic only",
+  "split": "custom grouped deterministic 80/10/10 approximate; not official UIEB split",
+  "counts": {
+    "test": 89,
+    "validation": 89,
+    "train": 711
+  },
+  "excluded": 1,
+  "training_pairs": 3925,
+  "validation_pairs": 429,
+  "historically_observed_UIEB": true,
+  "models": [
+    "SCT_adapt",
+    "SCT_scratch",
+    "CR_DICAM",
+    "CR_USHAPE"
+  ],
+  "comparison": "Scratch models share data, updates, losses, augmentation and seed. Adapted model is a separate continuation experiment.",
+  "learning_rate": {
+    "scratch": [
+      0.0002,
+      2e-05
+    ],
+    "continuation": [
+      1e-05,
+      1e-06
+    ]
+  },
+  "optimizer": "AdamW",
+  "weight_decay": 0.0001,
+  "gradient_norm_limit": 1.0,
+  "updates": 11784
+}

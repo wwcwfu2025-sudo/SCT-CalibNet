@@ -1,0 +1,22 @@
+{
+  "SCT_adapt": {
+    "file": "weights/SCT_adapt.pt",
+    "sha256": "c97e6888f1b65047e489d9d1d3da2b25df370a0f81a595257415687864319fa8",
+    "original_training_checkpoint_sha256": "ac14d12788cb4d8f6fd4badbd76e19dd9483de7c8723b443f47680857f26c88d",
+    "epoch": 24,
+    "updates": 11784
+  },
+  "SCT_scratch": {
+    "file": "weights/SCT_scratch.pt",
+    "sha256": "68692824d7268cfc4e58a532037d39bfd2ec8084ed1ed761a3634ed9ef5a7002",
+    "original_training_checkpoint_sha256": "93fd85290535c7d72f3361861cb3ce5aa2af1371c40ef3116a77898be3afaf09",
+    "epoch": 24,
+    "updates": 11784
+  },
+  "original": {
+    "file": "weights/sct_calibnet.pt",
+    "sha256": "6d94d1b493b30fd52ad47415f3e0cee8e02c26fa9872a94f0420ff35120f9bfd",
+    "epoch": 72,
+    "updates": 28944
+  }
+}
